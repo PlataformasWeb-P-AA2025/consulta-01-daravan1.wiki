@@ -1,6 +1,6 @@
 # Introducción
 
-<img src="https://blog.desdelinux.net/wp-content/uploads/2020/03/CouchDB-logo-1.png" width="600">
+![mongodb](https://github.com/user-attachments/assets/a3f74215-1372-4cf7-b8c8-d513ff4f2934)
 
 # Índice
 
@@ -10,14 +10,14 @@
 4. [Bibliografía](Bibliografía)
 
 
-## ¿Qué es CouchDB? 
+## ¿Qué es MongoDB? 
 
-Apache CouchDB es una base de datos de código abierto NoSQL, diseñada para ser orientada a documentos, que emplea Json para almacenar los datos y JavaScript como lenguaje de consulta  y transformaciones. Está pensada para ser simple, confiable y tolerante a fallos, ideal para aplicaciones distribuidas.
+MongoDB es una base de datos NoSQL de código abierto, diseñada para ser orientada a documentos, en la que los datos se almacenan en formato BSON (una extensión de JSON que permite tipos de datos más ricos). Está pensada para ser escalable, flexible y de alto rendimiento, ideal para aplicaciones modernas que requieren grandes volúmenes de datos y estructuras dinámicas.
 
-CouchDB destaca por:
+MongoDB se destaca por:
 
-*  Modelo de documentos: Los datos se almacenan como documentos JSON autoestructurados y pueden tener diferentes estructuras entre sí.
-* API RESTful: Se accede a los datos mediante peticiones HTTP estándar (GET, POST, PUT, DELETE).
-* Replicación automática: Permite replicación de datos entre servidores y dispositivos, ideal para aplicaciones offline.
-* Alta tolerancia a fallos: Maneja versiones y conflictos mediante un sistema de control de versiones tipo Git.
-* Indexación por vistas: Usa funciones JavaScript para crear vistas personalizadas de los datos.
+* Modelo de documentos: Los datos se almacenan como documentos BSON (muy similares a JSON), permitiendo estructuras jerárquicas, tipos complejos y esquemas flexibles.
+* Consultas poderosas: Ofrece un lenguaje de consultas rico y expresivo basado en JavaScript y operadores específicos de MongoDB.
+* Escalabilidad horizontal: Permite la fragmentación de datos (sharding) para distribuir la carga entre múltiples servidores.
+* Alta disponibilidad: Utiliza réplicas (replica sets) para asegurar tolerancia a fallos y continuidad operativa.
+* Índices avanzados: Soporta índices compuestos, geoespaciales, de texto completo y más, para mejorar el rendimiento de las consultas.
