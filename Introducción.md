@@ -1,6 +1,14 @@
-#  Instalación de MongoDB
+# Introducción
 
-![logo CouchDb](https://blog.desdelinux.net/wp-content/uploads/2020/03/CouchDB-logo-1.png)
+<img src="https://blog.desdelinux.net/wp-content/uploads/2020/03/CouchDB-logo-1.png" width="600">
+
+# Índice
+
+1. [Introducción](Introduccion)
+2. [Instalación en Windows](Instalación-en-Windows)
+3. [Instalación en Ubuntu](Instalación-en-Ubuntu)
+4. [Bibliografía](Bibliografía)
+
 
 ## ¿Qué es CouchDB? 
 
